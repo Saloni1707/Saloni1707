@@ -1,5 +1,9 @@
-<img src="waves.jpeg" width="250" align="left" style="border-radius: 12px; margin-right: 20px;" />
-
+<img
+  src="./Dreamy Pixel Girl on Retro Macintosh.png"
+  width="250"
+  align="left"
+  alt="Saloni on a retro Macintosh"
+/>
 Hi! I'm Saloni :)
 
 Welcome to my little corner of the internet !!! <br>
